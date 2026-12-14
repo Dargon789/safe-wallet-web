@@ -193,7 +193,7 @@
     "globals": "^15.14.0",
     "jest": "^30.5.2",
     "jest-expo": "~55.0.9",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "react-refresh": "^0.14.2",
     "react-test-renderer": "19.2.0",
     "redux-devtools-expo-dev-plugin": "^2.0.0",
