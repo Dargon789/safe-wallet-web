@@ -20,7 +20,7 @@ workflows:
         - 'actions/setup-node@v6.4.0'
         - 'aws-actions/configure-aws-credentials@v6.3.2'
         - 'mshick/add-pr-comment@v3.12.0'
-        - 'softprops/action-gh-release@v3.0.5'
+        - 'softprops/action-gh-release@v3.0.6'
     '.github/workflows/mobile-checks.yml':
         - 'actions/cache@v5.0.5'
         - 'actions/checkout@v7.0.1'
@@ -71,7 +71,7 @@ workflows:
         - 'actions/setup-node@v6.4.0'
         - 'aws-actions/configure-aws-credentials@v6.3.2'
         - 'mshick/add-pr-comment@v3.12.0'
-        - 'softprops/action-gh-release@v3.0.5'
+        - 'softprops/action-gh-release@v3.0.6'
     '.github/workflows/web-argos-storybook.yml':
         - 'actions/cache@v5.0.5'
         - 'actions/checkout@v7.0.1'
@@ -282,8 +282,8 @@ dependencies:
         commit: 'sha1-0bc3581177d9a0f8d555e07689384b376528e8fa'
         owner_id: 6962987
         repo_id: 306439799
-    'softprops/action-gh-release@v3.0.5':
-        ref: 'v3.0.5'
-        commit: 'sha1-88b783939ccdbabad21b9a37510aed7fad5f2e60'
+    'softprops/action-gh-release@v3.0.6':
+        ref: 'v3.0.6'
+        commit: 'sha1-76df9a0d4636bcedaa4271df5a97749b18adabf5'
         owner_id: 2242
         repo_id: 204253808
